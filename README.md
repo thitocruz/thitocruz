@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi there, I'm Thito Cruz 👋
 
-<!--
-**thitocruz/thitocruz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 1st-year **BSc (Hons) in Science of Computing** student at **Dorset College Dublin**, passionate about IT support, hardware troubleshooting, operating systems, and building practical tools with Python.
 
-Here are some ideas to get you started:
+- 💻 **Currently studying:** Python programming, Excel, SQL, computer fundamentals, Linux/Windows environments, and UI/UX design.
+- 🛠️ **Hands-on background:** PC assembly & component replacement, local/network printer troubleshooting, basic networking, and technical customer support.
+- 📚 **Extra coursework:** Python Track on DataCamp.
+- 📍 **Location:** Dublin, Ireland
+- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/thito-cruz/) | thitoleoncio@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔧 Tech & Tools I Work With
+
+- **Languages & Scripting:** Python, Bash (basics), PowerShell (basics)
+- **Operating Systems:** Windows, Linux, Android/iOS
+- **Hardware & Networking:** PC Diagnostics & Assembly, Printer/Spooler Troubleshooting, Router/Wi-Fi Setup, Asset Management
+- **Design & Productivity:** Figma, Draw.io, Microsoft Office 365
